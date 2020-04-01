@@ -21,7 +21,7 @@ ssh-keygen -t rsa -b 4096 -C "yourname@your.email"
 5. cliccare il pulsante verde in alto a destra "New SSH key"
 6. immettere il nome della key es. "github_rsa - Nome Workstation"
 7. incollare il contenuto del file con la chiave pubblica (nel nostro esempio: github_rsa.pub). Il contenuto è un testo che comincia per ssh-rsa.. e termina con la email immessa)
-8. confermare con pulsante "add SSH key" e successivamente immettendo la password del proprio account github.
+8. confermare con pulsante "Add SSH key" e successivamente immettendo la password del proprio account github.
 
 
 ## Utilizzare le chiavi ssh per pushare su github con SmartGit
