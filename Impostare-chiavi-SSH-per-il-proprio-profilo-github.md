@@ -1,5 +1,3 @@
-# Impostare chiavi SSH per il proprio profilo github
-
 ## Generare le chiavi ssh
 
 1. Aprire il terminale
