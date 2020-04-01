@@ -12,7 +12,7 @@ ssh-keygen -t rsa -b 4096 -C "yourname@your.email"
 
 ## Impostare la chiave pubblica nel proprio profilo github
 
-1. loggarsi in gihub
+1. loggarsi in github
 2. cliccare l'icona in alto a destra (quella del proprio account)
 3. selezionare la voce "Settings" (penultima in basso)
 4. cliccare sulla voce del menu di sinistra "SSH and GPG keys"
@@ -24,9 +24,9 @@ ssh-keygen -t rsa -b 4096 -C "yourname@your.email"
 
 ## Utilizzare le chiavi ssh per pushare su github con SmartGit
 
-1. clonare un repository su cui si ha scrittura con SmartGit, utilizzare la vesrione ssh dell'url del repository 
+1. clonare un repository su cui si ha scrittura con SmartGit, utilizzare la versione ssh dell'url del repository 
 2. al push delle modifiche SmartGit chiede di immettere le credenziali, impostare "Authentication Type: Private Key" e caricare la chiave privata generata in precedenza (nel nostro esempio: github_rsa)
-3. immettere la passphrase selezionata al momento della creazione delle chiavi ssh eseguito in precedenza
+3. immettere la pass-phrase selezionata al momento della creazione delle chiavi ssh eseguito in precedenza
 <p align="center">
 <img src="https://github.com/ivpcode/guide/blob/master/smartgit-credentials.jpg" width="350">
 </p>
