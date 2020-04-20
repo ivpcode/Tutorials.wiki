@@ -13,7 +13,7 @@ export PATH=$PATH:/usr/local/go/bin
 ##### Testare l'installazione
 * mkdir ~/gotest
 * cd gotest
-* nano test.go
+* nano gotest.go
 ```
 package main
 
@@ -23,5 +23,7 @@ func main() {
     fmt.Printf("Mandi!!\n")
 }
 ```
-
+* go build
+* ./gotest
+> Output: Mandi!!
 
