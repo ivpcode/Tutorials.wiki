@@ -4,6 +4,7 @@ sudo yum install gcc gcc-c++ make
 ```
 
 <br>
+
 #### Procedura di indagine:
 * wget http://ftp.br.debian.org/debian/pool/main/b/build-essential/build-essential_12.8_amd64.deb
 * ar build-essential_12.8_amd64.deb
