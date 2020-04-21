@@ -3,7 +3,8 @@ Curiosando all'interno del pacchetto l'equivalente in CentOS-7 è (praticamente)
 sudo yum install gcc gcc-c++ make 
 ```
 
-Procedura:
+
+Procedura di indagine:
 * wget http://ftp.br.debian.org/debian/pool/main/b/build-essential/build-essential_12.8_amd64.deb
 * ar build-essential_12.8_amd64.deb
 > A questo punto abbiamo 3 files:
