@@ -9,7 +9,7 @@
 * sudo systemctl start xrdp 
 * sudo systemctl status xrdp 
 
-> Verify port listening: netstat -antup | grep xrdp
+> Verify port listening: ``netstat -antup | grep xrdp``
 
 #### Firewall config
 * sudo firewall-cmd --permanent --add-port=3389/tcp
