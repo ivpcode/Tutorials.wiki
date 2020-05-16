@@ -1,5 +1,3 @@
-# Elenco guide e tutorial
-
 ## GitHub
 1. [GitHub - Impostare le chiavi SSH per il proprio profilo](https://github.com/ivpcode/guide/wiki/Impostare-chiavi-SSH-per-il-proprio-profilo-github)
 
