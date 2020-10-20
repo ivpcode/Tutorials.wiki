@@ -32,7 +32,7 @@ registry=https://npm.pkg.github.com/ORGANIZATION
   },
 ```
 
-* Creare un file ``.npmignore`` in cui inserire tutte le directories / files che non devono fare parte del pacchetto npm. In questo senso attenzione che la procedura di deploy include ricorsivamente nel pacchetto tutte le directory che trova a livello di ``package.json``, quindi se non si presta attenzione potrebbero finire all'interno del pacchetto json delle cose perfettamente inutili.
+* Creare un file ``.npmignore`` in cui inserire tutte le directories / files che non devono fare parte del pacchetto npm. In questo senso attenzione che la procedura di deploy include ricorsivamente nel pacchetto tutte le directory che trova a livello di ``package.json``, quindi se non si presta attenzione potrebbero finire all'interno del pacchetto json delle cose perfettamente inutili.  All'atto dell'operazione di deploy verificare la sezione `` === Tarball Contents ===`` dell'output del comando in console.
 
 * Per pubblicare il pacchetto eseguire: ``npm run build`` e poi se non ci sono segnalazioni di errori: ``npm run deploy``. A questo punto andando nel repository github appare il pacchetto della versione corretta nella sezione "Packages"
 
