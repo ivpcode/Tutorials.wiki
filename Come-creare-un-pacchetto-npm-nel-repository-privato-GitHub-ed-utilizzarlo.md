@@ -40,7 +40,7 @@ registry=https://npm.pkg.github.com/ORGANIZATION
 
 ### Versioni beta
 
-Per creare dei pacchetti di prova, è **FONDAMENTALE** utilizzare il tag beta, che evita il download del pacchetto se non esplicitamente specificato dal developer utilizzatore. Deployando delle versioni instabili senza il tag beta, ma utilizzando versioni incrementali normali, comporta che qualunque developer utilizzatore facendo npm install o npm update si scarichi la versione instabile. 
+Per creare dei pacchetti di prova, è **FONDAMENTALE** utilizzare il tag beta, che evita il download del pacchetto se non esplicitamente specificato dal developer utilizzatore. Deployando delle versioni instabili senza il tag beta, ma utilizzando versioni incrementali normali, comporta che qualunque developer utilizzatore facendo npm install o npm update si scarichi la versione instabile. Si può osservare che nella sezione packages del repository github le versioni marcate beta sono considerate come non definitive, di fatto resta marcata "latest version" solo l'ultima versione deployata senza tag beta.
 Esempio per deployare esplicitamente un beta:
 
 ```
