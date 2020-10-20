@@ -50,5 +50,5 @@ npm publish --tag beta
 Esempio per utilizzare una versione beta: 
 
 ```
-npm install @ORGANIZATION/types.js@beta.
+npm install @ORGANIZATION/types.js@beta
 ```
