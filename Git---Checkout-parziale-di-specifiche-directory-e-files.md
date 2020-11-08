@@ -1,5 +1,4 @@
-> Premessa:sono supportati solo versioni di git recenti (> 2.19)
-
+> Premessa: il checkout parziale è supportato solo da versioni recenti (> 2.19) di git 
 ### Inizializzazione
 
 Procedura da eseguire sul sistema di destinazione:
