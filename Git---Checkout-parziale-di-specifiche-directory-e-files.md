@@ -7,7 +7,7 @@
 * git remote add origin **<url git da clonare>**
 * git config core.sparsecheckout true
 * nano .git/info/sparse-checkout
-> inserire in ogni riga del file le directory ed i singoli files da pullare. Le directory devono terminare con il carattere / 
+> inserire una riga per ogni elemento incluso nel checkout (directory e singoli files). Le directory devono terminare con il carattere / 
 
 
 ### Esecuzione operazione di pull
