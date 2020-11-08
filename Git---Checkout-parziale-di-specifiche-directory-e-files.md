@@ -1,8 +1,6 @@
 > Premessa: il checkout parziale è supportato solo da versioni recenti (> 2.19) di git 
 ### Inizializzazione
 
-Procedura da eseguire sul sistema di destinazione:
-
 * mkdir dest_dir
 * cd dest_dir
 * git init
