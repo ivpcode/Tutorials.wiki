@@ -11,7 +11,7 @@
 
 
 ### Esecuzione operazione di pull
-Nel seguito si sincronizza al branch master. E' possibile specificare altri branch sostituendo 'nome del branch' a master.
+Nel seguito si sincronizza al branch master. E' possibile specificare altri branch sostituendo master con 'nome del branch'.
 
 > Attenzione la seguente procedura elimina tutte le eventuali modifiche ai file presenti nella directory dest_dir e la sincronizza all'identità con il repository git
 
