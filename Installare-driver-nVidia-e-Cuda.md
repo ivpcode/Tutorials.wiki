@@ -8,7 +8,7 @@
 
 * sudo grub2-mkconfig -o /boot/grub2/grub.cfg
 * sudo nano /etc/modprobe.d/blacklist.conf
-> aggiungere una riga con: blacklist nouveau
+> aggiungere una riga con: ``blacklist nouveau``
 * sudo mv /boot/initramfs-$(uname -r).img /boot/initramfs-$(uname -r)-nouveau.img
 * sudo dracut /boot/initramfs-$(uname -r).img $(uname -r)
 * sudo reboot
