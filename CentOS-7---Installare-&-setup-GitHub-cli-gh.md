@@ -13,3 +13,9 @@
 
 * gh release create <Tag della release> <File della release>
 
+
+### Downloadare a release
+
+> Installare gh e loggarsi
+
+* gh release download -R <Url del repository su github> -p *.<Estensione del file di release>
